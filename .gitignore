@@ -1,0 +1,31 @@
+# --- Database ---
+# Exclude database dump files or sensitive SQL files
+*.sql
+*.db
+*.sqlite
+
+# --- Operating System ---
+# Exclude OS-specific system files
+.DS_Store
+Thumbs.db
+.Trash/
+
+# --- IDE / Editor ---
+# Exclude IDE configuration folders (VS Code, Cloud IDE, etc.)
+.vscode/
+.idea/
+.settings/
+.project
+.classpath
+
+# --- Documentation ---
+# Exclude screenshots if you prefer not to store them in the main repository
+# Remove the following lines if you need to keep them in the repo
+*.png
+*.jpg
+*.jpeg
+
+# --- Logs and Temporary Files ---
+*.log
+*.tmp
+temp/
